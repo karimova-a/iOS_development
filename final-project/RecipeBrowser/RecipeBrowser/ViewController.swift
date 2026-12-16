@@ -12,6 +12,7 @@ class ViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
+        RecipeService().fetchRecipes(category: .seafood) { result in print(result) }
     }
 
 
